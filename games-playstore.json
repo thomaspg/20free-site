@@ -2,6 +2,66 @@
   "catalog_version": 3,
   "games": [
     {
+      "id": "sudoku",
+      "name": "Sudoku",
+      "icon": "https://20free.eu/icons/sudoku.png",
+      "play_store": "https://play.google.com/store/apps/details?id=com.twentyfree.sudoku",
+      "app_store": null,
+      "categories": [
+        "puzzle"
+      ]
+    },
+    {
+      "id": "boxpusher",
+      "name": "Box Pusher",
+      "icon": "https://20free.eu/icons/boxpusher.png",
+      "play_store": "https://play.google.com/store/apps/details?id=com.twentyfree.boxpusher",
+      "app_store": null,
+      "categories": [
+        "puzzle"
+      ]
+    },
+    {
+      "id": "brickbreaker",
+      "name": "Brick Breaker",
+      "icon": "https://20free.eu/icons/brickbreaker.png",
+      "play_store": "https://play.google.com/store/apps/details?id=com.twentyfree.brickbreaker",
+      "app_store": null,
+      "categories": [
+        "arcade"
+      ]
+    },
+    {
+      "id": "bridges",
+      "name": "Island Bridges",
+      "icon": "https://20free.eu/icons/bridges.png",
+      "play_store": "https://play.google.com/store/apps/details?id=com.twentyfree.bridges",
+      "app_store": null,
+      "categories": [
+        "puzzle"
+      ]
+    },
+    {
+      "id": "circlepins",
+      "name": "Circle Pins",
+      "icon": "https://20free.eu/icons/circlepins.png",
+      "play_store": "https://play.google.com/store/apps/details?id=com.twentyfree.circlepins",
+      "app_store": null,
+      "categories": [
+        "arcade"
+      ]
+    },
+    {
+      "id": "hungryball",
+      "name": "Hungry Ball",
+      "icon": "https://20free.eu/icons/hungryball.png",
+      "play_store": "https://play.google.com/store/apps/details?id=com.twentyfree.hungryball",
+      "app_store": null,
+      "categories": [
+        "arcade"
+      ]
+    },
+    {
       "id": "aquarium",
       "name": "Aquarium",
       "icon": "https://20free.eu/icons/aquarium.png",
@@ -10,6 +70,27 @@
       "categories": [
         "puzzle"
       ]
+    },
+    {
+      "id": "colorflood",
+      "name": "Color Flood",
+      "icon": "https://20free.eu/icons/colorflood.png",
+      "play_store": "https://play.google.com/store/apps/details?id=com.twentyfree.colorflood",
+      "app_store": null,
+      "categories": [
+        "puzzle"
+      ]
+    },
+    {
+      "id": "spaceshooter",
+      "name": "Space Shooter",
+      "icon": "https://20free.eu/icons/spaceshooter.png",
+      "play_store": "https://play.google.com/store/apps/details?id=com.twentyfree.spaceshooter",
+      "app_store": null,
+      "categories": [
+        "arcade"
+      ],
+      "featured": true
     }
   ]
 }
