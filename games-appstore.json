@@ -52,6 +52,46 @@
       ]
     },
     {
+      "id": "dominosa",
+      "name": "Dominosa",
+      "icon": "https://20free.eu/icons/dominosa.png",
+      "play_store": "https://play.google.com/store/apps/details?id=com.twentyfree.dominosa",
+      "app_store": null,
+      "categories": [
+        "puzzle"
+      ]
+    },
+    {
+      "id": "dropdodge",
+      "name": "Drop Dodge",
+      "icon": "https://20free.eu/icons/dropdodge.png",
+      "play_store": "https://play.google.com/store/apps/details?id=com.twentyfree.dropdodge",
+      "app_store": null,
+      "categories": [
+        "arcade"
+      ]
+    },
+    {
+      "id": "futoshiki",
+      "name": "Sign Grid",
+      "icon": "https://20free.eu/icons/futoshiki.png",
+      "play_store": "https://play.google.com/store/apps/details?id=com.twentyfree.futoshiki",
+      "app_store": null,
+      "categories": [
+        "puzzle"
+      ]
+    },
+    {
+      "id": "gapdash",
+      "name": "Gap Dash",
+      "icon": "https://20free.eu/icons/gapdash.png",
+      "play_store": "https://play.google.com/store/apps/details?id=com.twentyfree.gapdash",
+      "app_store": null,
+      "categories": [
+        "arcade"
+      ]
+    },
+    {
       "id": "hungryball",
       "name": "Hungry Ball",
       "icon": "https://20free.eu/icons/hungryball.png",
