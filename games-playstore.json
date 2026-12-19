@@ -12,6 +12,16 @@
       ]
     },
     {
+      "id": "binarypuzzle",
+      "name": "Binary Puzzle",
+      "icon": "https://20free.eu/icons/binarypuzzle.png",
+      "play_store": "https://play.google.com/store/apps/details?id=com.twentyfree.binarypuzzle",
+      "app_store": null,
+      "categories": [
+        "puzzle"
+      ]
+    },
+    {
       "id": "boxpusher",
       "name": "Box Pusher",
       "icon": "https://20free.eu/icons/boxpusher.png",
@@ -92,6 +102,16 @@
       ]
     },
     {
+      "id": "orbitjump",
+      "name": "Orbit Jump",
+      "icon": "https://20free.eu/icons/orbitjump.png",
+      "play_store": "https://play.google.com/store/apps/details?id=com.twentyfree.orbitjump",
+      "app_store": null,
+      "categories": [
+        "arcade"
+      ]
+    },
+    {
       "id": "hungryball",
       "name": "Hungry Ball",
       "icon": "https://20free.eu/icons/hungryball.png",
@@ -119,6 +139,16 @@
       "app_store": null,
       "categories": [
         "puzzle"
+      ]
+    },
+    {
+      "id": "zigzag",
+      "name": "Zigzag Ball",
+      "icon": "https://20free.eu/icons/zigzag.png",
+      "play_store": "https://play.google.com/store/apps/details?id=com.twentyfree.zigzag",
+      "app_store": null,
+      "categories": [
+        "arcade"
       ]
     },
     {
